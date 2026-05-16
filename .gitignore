@@ -1,0 +1,56 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# VS Code settings
+.vscode/
+
+# PyCharm settings
+.idea/
+
+# Environment variables
+.env
+
+# Windows system files
+Thumbs.db
+
+# Mac system files
+.DS_Store
+
+# Temporary files
+*.tmp
+*.log
+
+# Python build files
+build/
+dist/
+*.egg-info/
+
+# Notebook exports
+*.html
+*.pdf
+
+# Matplotlib cache
+.matplotlib/
+
+# Seaborn cache
+.cache/
+
+# Large datasets
+*.csv
+*.xlsx
+*.xls
+
+# Dataset folders
+data/
+datasets/
